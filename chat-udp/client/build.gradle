@@ -1,0 +1,12 @@
+plugins {
+    id 'application'
+}
+
+application {
+    mainClass = 'com.icesi.chat.client.ClientApp'
+}
+
+// Permite leer stdin cuando se usa :client:run (para Scanner.nextLine)
+tasks.named("run") {
+    standardInput = System.in
+}
